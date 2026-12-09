@@ -51,6 +51,13 @@ background:var(--mi);color:#04140B;font-size:15px;font-weight:600;white-space:no
 .hero{position:relative;z-index:2;text-align:center;padding:80px 0 0}
 h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:128px;line-height:.92;letter-spacing:-.025em}
 .hero p.l{font-size:19px;color:var(--tx2);margin:22px auto 0;max-width:46ch}
+/* selos do topo (09/12): 1º lugar no ranking, com link para o perfil, e a formação */
+.selos{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px;margin:0 auto 30px}
+.selo{display:inline-flex;align-items:center;gap:8px;height:34px;padding:0 14px;border-radius:99px;border:1px solid rgba(245,181,68,.5);background:rgba(245,181,68,.08);font:500 13.5px/1 "Geist Mono",ui-monospace,monospace;letter-spacing:-.01em;color:var(--tx);white-space:nowrap}
+.selo .ic{color:var(--am);font-size:15px}
+a.selo{transition:border-color .16s,background-color .16s}
+a.selo:hover{border-color:var(--am);background:rgba(245,181,68,.14)}
+.selo.cl{border-color:var(--ln2);background:transparent;color:var(--tx2)}
 /* paleta de comando */
 .pal{position:relative;margin:44px auto 0;max-width:1000px;text-align:left;background:var(--s1);border:1px solid var(--ln2);border-radius:18px;
 box-shadow:0 40px 90px -30px rgba(0,0,0,.9),0 0 0 6px rgba(255,255,255,.02)}
@@ -273,6 +280,8 @@ background:radial-gradient(70% 120% at 0% 0%,rgba(74,222,154,.10),transparent 60
  .hero{padding:44px 0 0}
  h1{font-size:60px;line-height:.94}
  .hero p.l{font-size:16px;margin-top:16px}
+ .selos{gap:8px;margin-bottom:22px}
+ .selo{height:30px;padding:0 12px;font-size:12.5px}
  .pal{margin-top:30px;border-radius:14px}
  .pal .in{height:56px;padding:0 12px 0 16px;gap:10px}
  .pal .in>.ic{font-size:18px}
