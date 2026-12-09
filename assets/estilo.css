@@ -58,6 +58,10 @@ h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:128px;
 a.selo{transition:border-color .16s,background-color .16s}
 a.selo:hover{border-color:var(--am);background:rgba(245,181,68,.14)}
 .selo.cl{border-color:var(--ln2);background:transparent;color:var(--tx2)}
+/* faixa de selos no topo das páginas internas (mesmo componente do hero da página inicial) */
+.faixa-selos{position:relative;z-index:2}
+.faixa-selos .selos{justify-content:flex-start;margin:22px 0 0}
+.faixa-selos+.w>.ahero,.faixa-selos+.w>.phero{padding-top:34px}
 /* paleta de comando */
 .pal{position:relative;margin:44px auto 0;max-width:1000px;text-align:left;background:var(--s1);border:1px solid var(--ln2);border-radius:18px;
 box-shadow:0 40px 90px -30px rgba(0,0,0,.9),0 0 0 6px rgba(255,255,255,.02)}
@@ -282,6 +286,10 @@ background:radial-gradient(70% 120% at 0% 0%,rgba(74,222,154,.10),transparent 60
  .hero p.l{font-size:16px;margin-top:16px}
  .selos{gap:8px;margin-bottom:22px}
  .selo{height:30px;padding:0 12px;font-size:12.5px}
+ .faixa-selos .selos{margin:14px 0 0;gap:6px}
+ .faixa-selos .selo{height:27px;padding:0 10px;gap:6px;font-size:11.5px}
+ .faixa-selos .selo .ic{font-size:13px}
+ .faixa-selos+.w>.ahero,.faixa-selos+.w>.phero{padding-top:20px}
  .pal{margin-top:30px;border-radius:14px}
  .pal .in{height:56px;padding:0 12px 0 16px;gap:10px}
  .pal .in>.ic{font-size:18px}
