@@ -26,117 +26,91 @@
 <link rel="apple-touch-icon" href="../assets/icone-180.png?v=7370288e">
 <link rel="preload" href="../assets/geist-latin-normal-100-900.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/instrumentserif-latin-normal-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/instrumentserif-latin-italic-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/estilo.css?v=d613894a">
 <script>document.documentElement.className="com-js"</script>
 <style>
-.gh{position:relative;z-index:2;padding:76px 0 0}
-.gh .w{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:72px;align-items:center}
-.gh .selo{height:36px;padding:0 15px;margin-top:26px}
-.gh .selo .ic+.ic{color:var(--tx2);font-size:12px;margin-left:-2px}
-.gh h1{font-size:128px;line-height:.9;letter-spacing:-.02em}
-.g-sub{margin-top:18px;font-size:30px;line-height:1.2;font-weight:500;letter-spacing:-.02em;color:var(--tx);text-wrap:balance}
-.g-sub span{display:block}
-.g-sub span+span{margin-top:8px}
-.gh p.l{margin-top:24px;font-size:19px;line-height:1.55;color:var(--tx2);max-width:44ch;text-wrap:pretty}
-.gh p.l b{font-weight:600;color:var(--tx)}
-.btn.g-wa{height:58px;padding:0 28px;font-size:17px;border-radius:12px;gap:10px}
-.btn.g-wa .ic{font-size:21px}
-.gh .btn.g-wa{margin-top:22px}
-.g-preco{margin-top:32px}
-.g-valor{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
-.g-valor span{font:500 13px/1 "Geist Mono",ui-monospace,monospace;letter-spacing:-.01em;color:var(--tx2)}
-.g-valor b{font:400 68px/.9 "Instrument Serif",Georgia,serif;letter-spacing:-.02em;color:var(--mi);white-space:nowrap}
-.g-cond{margin-top:8px;font-size:15px;line-height:1.45;color:var(--tx2);text-wrap:balance}
-.cta .g-preco{margin-top:28px}
-.cta .g-valor{align-items:center}
-.cta .g-cond{text-align:center}
-.cta .g-preco+.bt{margin-top:24px}
-.gn{border:1px solid var(--ln2);border-radius:16px;background:var(--s1);overflow:hidden}
-.gn-cab{padding:26px 26px 22px;background:linear-gradient(180deg,rgba(74,222,154,.075),rgba(74,222,154,.015))}
-.gn-cab h2{font:500 12.5px/1 "Geist Mono",ui-monospace,monospace;letter-spacing:-.01em;color:var(--mut);max-width:none}
-.gn-nota{display:flex;align-items:flex-end;gap:18px;margin-top:20px}
-.gn-nota b{font:400 92px/.78 "Instrument Serif",Georgia,serif;letter-spacing:-.03em;color:var(--tx)}
-.gn-nota .st{display:flex;gap:3px;color:var(--am);font-size:18px}
-.gn-nota span{display:block;margin-top:9px;font:500 13px/1.3 "Geist Mono",ui-monospace,monospace;color:var(--tx2)}
-.gn-num{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--ln)}
-.gn-num>div{padding:16px 26px 17px}
-.gn-num>div+div{border-left:1px solid var(--ln)}
-.gn-num b{display:block;font:400 36px/1 "Instrument Serif",Georgia,serif;color:var(--tx)}
-.gn-num span{display:block;margin-top:7px;font:500 12.5px/1.3 "Geist Mono",ui-monospace,monospace;color:var(--mut)}
-.gn-pe{padding:16px 26px 20px;border-top:1px solid var(--ln)}
-.gn-pe .btn{width:100%;height:46px}
-.gn-pe p{margin-top:11px;font:500 11.5px/1.4 "Geist Mono",ui-monospace,monospace;color:var(--mut);text-align:center}
-.gv{padding:120px 0 0}
-.gv .cab p{max-width:40ch}
-.gv-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
-.gv-g .dq{margin:0}
-.gv .dq .qm{flex-direction:column;justify-content:flex-start;gap:5px}
-.gv .dq .qm b{font-size:13.5px;color:var(--tx)}
-.gv-mais{margin-top:28px}
-.gv-mais .btn{height:46px;padding:0 20px}
-.gf{padding:120px 0 0}
-.gf .cta small span+span:before{content:"·";margin:0 10px;color:var(--ln2)}
-.gf .cta p{text-wrap:balance}
-.g-rod{margin-top:96px;padding:26px 0 34px;border-top:1px solid var(--ln);font:500 12.5px/1.4 "Geist Mono",ui-monospace,monospace;color:var(--mut)}
-.g-rod .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px 24px}
-.g-rod a{color:var(--tx2);border-bottom:1px solid var(--ln2);transition:color .16s,border-color .16s}
+:root{--v:1vh}
+@supports (height:1svh){:root{--v:1svh}}
+.gw{max-width:1040px;margin:0 auto;padding:0 40px}
+.gh .gw{display:flex;flex-direction:column;min-height:100vh;min-height:100svh;padding-bottom:40px}
+.g-top{display:flex;align-items:center;height:76px;flex:none}
+.gh h1{margin-top:auto;font-size:clamp(84px,calc(15*var(--v)),132px);line-height:.92}
+.gh h1 a{white-space:nowrap;color:inherit}
+.gh h1 a .ic{position:relative;top:-2em;display:inline-block;margin-left:.25em;font-size:.24em;vertical-align:baseline;color:var(--mut)}
+.g-apoio{margin-top:14px;font-size:22px;line-height:1.3;color:var(--tx2);text-wrap:balance}
+.ga{position:relative;overflow:hidden;margin:32px 0 28px;border:1px solid var(--ln2);border-radius:18px;background:var(--s1);padding:30px 36px 0}
+.ga-c{display:flex;align-items:center;justify-content:space-between;height:44px}
+.ga-c .st{display:flex;gap:5px;color:var(--am);font-size:32px}
+.ga-p{display:grid;place-items:center;width:44px;height:44px;margin-right:-12px;padding:0;border:0;border-radius:10px;background:none;color:var(--mut);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.ga-p[hidden]{display:none}
+.ga-p svg{width:18px;height:18px}
+.ga-p .i{display:none}
+.ga-p[data-i=pausa] .i-pausa,.ga-p[data-i=segue] .i-segue,.ga-p[data-i=passa] .i-passa{display:block}
+.ga-l{display:flex;gap:40px;margin-top:20px;padding:0;list-style:none;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.ga-l::-webkit-scrollbar{display:none}
+.ga-l li{flex:0 0 100%;display:flex;flex-direction:column;scroll-snap-align:start}
+.ga-l blockquote{margin:0;font:400 clamp(40px,calc(7.2*var(--v)),62px)/1.08 "Instrument Serif",Georgia,serif;letter-spacing:-.012em;color:var(--tx);text-wrap:balance}
+.ga-l p{margin-top:auto;padding-top:18px;font-size:17px;line-height:1.2;font-weight:500;color:var(--tx2)}
+.ga-l.roda{display:grid;overflow:visible}
+.ga-l.roda li{grid-area:1/1;opacity:0;transform:translateX(28px)}
+.ga-l.roda li.on{opacity:1;transform:none;transition:opacity .18s ease-out .05s,transform .28s cubic-bezier(.2,.7,.2,1) .05s}
+.ga-l.roda li.sai{transform:translateX(-28px);transition:opacity .1s ease-in,transform .1s ease-in}
+.ga-n{display:flex;align-items:center;gap:7px;margin:22px -36px 0;padding:0 36px;height:54px;border-top:1px solid var(--ln);font-size:15.5px;color:var(--tx2)}
+.ga-n b{font-weight:600;color:var(--tx)}
+.ga-n .ic{color:var(--mut)}
+.g-acao{display:flex;align-items:center;gap:22px;margin-bottom:auto}
+.btn.g-wa{height:60px;padding:0 30px;font-size:18px;border-radius:12px;gap:10px}
+.btn.g-wa .ic{font-size:22px}
+.g-preco{font-size:17px;line-height:1.35;color:var(--tx2);text-wrap:balance}
+.g-preco b{font-weight:600;color:var(--tx)}
+.g-preco b,.g-preco span{white-space:nowrap}
+.gq{border-top:1px solid var(--ln);background:var(--s1);padding:80px 0}
+.gq .gw{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px 64px;align-items:end}
+.gq h2{font-size:60px;max-width:none;grid-column:1/-1}
+.gq-t{font-size:18px;line-height:1.55;color:var(--tx2);max-width:46ch;text-wrap:pretty}
+.gq-t b{display:block;font-weight:600;color:var(--tx)}
+.gq-t b+b{margin-bottom:6px}
+.gq-a{display:grid;gap:14px;justify-items:start}
+.g-rod{padding:24px 0 30px;font-size:13.5px;line-height:1.5;color:var(--mut)}
+.g-rod .gw{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 28px}
+.g-rod a{color:var(--tx2);border-bottom:1px solid var(--ln2)}
 .g-fixo{display:none}
-@media (hover:hover){.btn.g-wa:hover{background:#6CE9B0}a.selo:hover{border-color:var(--am);background:rgba(245,181,68,.14)}.g-rod a:hover{color:var(--tx);border-color:var(--mi)}
- .gn-pe .btn.cl:hover,.gv-mais .btn.cl:hover{background:var(--s3);border-color:var(--tx2)}}
-@media (min-width:761px) and (max-width:1100px){
- .gh .w{grid-template-columns:minmax(0,1fr);gap:48px}
- .gh h1{font-size:112px}
- .gn{max-width:520px}
-}
+.btn.g-wa:focus-visible,.ga-p:focus-visible,.ga-n:focus-visible,.gh h1 a:focus-visible{outline:2px solid var(--mi);outline-offset:3px}
+.ga-n:focus-visible{outline-offset:-4px}
+@media (hover:hover){.btn.g-wa:hover{background:#6CE9B0}.ga-p:hover{color:var(--tx);background:var(--s3)}.ga-n:hover{color:var(--tx)}.gh h1 a:hover .ic{color:var(--mi)}.g-rod a:hover{color:var(--tx);border-color:var(--mi)}}
 @media (max-width:768px){
- body{padding-bottom:calc(112px + env(safe-area-inset-bottom,0px))}
+ .gw{padding:0 20px}
+ .gh .gw{padding-bottom:calc(14px + env(safe-area-inset-bottom,0px))}
+ .g-top{height:clamp(44px,calc(8.5*var(--v)),64px);margin-bottom:clamp(2px,calc(1.4*var(--v)),14px)}
+ .gh h1{margin-top:auto;font-size:clamp(58px,min(26.5vw,calc(12.6*var(--v))),124px);line-height:.86}
+ .gh h1 a .ic{margin-left:.15em}
+ .g-apoio{margin:clamp(6px,calc(1.6*var(--v)),16px) 0 14px;font-size:clamp(13.5px,4.3vw,18px);line-height:1.3}
+ .ga{display:flex;flex-direction:column;min-height:calc(38*var(--v));margin:auto 0;padding:clamp(8px,calc(1.8*var(--v)),22px) 18px 0;border-radius:16px}
+ .ga-c .st{font-size:clamp(24px,7vw,30px);gap:4px}
+ .ga-p{margin-right:-10px}
+ .ga-l{flex:1;margin-top:clamp(4px,calc(1.2*var(--v)),14px);gap:36px}
+ .ga-l blockquote{font-size:clamp(27px,min(calc((100vw - 76px)/7.55),calc(5.2*var(--v))),48px);line-height:1.08}
+ .ga-l p{padding-top:clamp(8px,calc(2.2*var(--v)),22px);font-size:16px}
+ .ga-n{margin:clamp(8px,calc(1.6*var(--v)),18px) -18px 0;padding:0 18px;height:46px;font-size:15px}
+ .g-acao{flex-direction:column;align-items:stretch;gap:9px;margin:14px 0 0}
+ .btn.g-wa{width:100%;height:58px}
+ .g-preco{font-size:15px;text-align:center}
+ .gq{padding:52px 0 44px}
+ .gq .gw{grid-template-columns:minmax(0,1fr);gap:14px}
+ .gq h2{font-size:44px}
+ .gq-t{font-size:16.5px}
+ .gq-t b{font-size:clamp(13.5px,4.3vw,16.5px)}
+ .gq-a{justify-items:stretch;gap:9px;margin-top:10px}
+ body{padding-bottom:env(safe-area-inset-bottom,0px)}
  .g-fixo{display:block;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:36px 20px calc(12px + env(safe-area-inset-bottom,0px));
   background:linear-gradient(180deg,rgba(10,10,11,0),var(--bg) 24px);pointer-events:none;visibility:hidden;opacity:0;
   transform:translateY(100%);transition:transform .26s cubic-bezier(.2,.7,.2,1),opacity .2s ease,visibility 0s linear .26s}
  .g-fixo.on{visibility:visible;opacity:1;transform:none;transition-delay:0s}
- .g-fixo .btn.g-wa{width:100%;pointer-events:auto;box-shadow:0 8px 22px rgba(0,0,0,.42),0 2px 6px rgba(0,0,0,.28)}
+ .g-fixo .btn.g-wa{pointer-events:auto;box-shadow:0 8px 22px rgba(0,0,0,.42),0 2px 6px rgba(0,0,0,.28)}
 }
-@media (max-width:768px) and (prefers-reduced-motion:reduce){.g-fixo{transition:none}}
-@media (max-width:760px){
- .nav{height:56px}
- .gh{padding:14px 0 0}
- .gh .w{grid-template-columns:minmax(0,1fr);gap:30px}
- .gh .selo{height:32px;padding:0 12px;font-size:12px;margin-top:10px}
- .gh h1{font-size:84px;line-height:.85}
- .g-sub{margin-top:10px;font-size:22px;line-height:1.12}
- .g-sub span+span{margin-top:4px}
- .gh p.l{margin-top:10px;font-size:15px;line-height:1.42}
- .btn.g-wa{width:100%;height:58px;font-size:17px}
- .gh .btn.g-wa{margin-top:10px}
- .g-preco{margin-top:24px}
- .g-valor{gap:8px}
- .g-valor span{font-size:12px}
- .g-valor b{font-size:56px}
- .g-cond{margin-top:6px;font-size:14px}
- .gh .g-preco{margin-top:12px;display:flex;align-items:flex-end;gap:16px}
- .gh .g-valor{flex:none;gap:6px}
- .gh .g-valor b{font-size:48px}
- .gh .g-cond{margin:0 0 1px;font-size:13px;line-height:1.35;text-wrap:balance}
- .cta .g-preco{margin-top:22px}
- .cta .g-preco+.bt{margin-top:20px}
- .gn{border-radius:14px}
- .gn-cab{padding:20px 18px 18px}
- .gn-nota{gap:14px;margin-top:16px}
- .gn-nota b{font-size:76px}
- .gn-nota .st{font-size:16px}
- .gn-nota span{font-size:12.5px}
- .gn-num>div{padding:14px 18px 15px}
- .gn-num b{font-size:31px}
- .gn-num span{font-size:11.5px}
- .gn-pe{padding:14px 18px 16px}
- .gv{padding-top:72px}
- .gv-g{grid-template-columns:minmax(0,1fr);gap:12px}
- .gv-mais{margin-top:20px}
- .gv-mais .btn{width:100%}
- .gf{padding-top:72px}
- .gf .cta small span+span:before{display:none}
- .g-rod{margin-top:72px;padding:22px 0 30px;font-size:12px}
-}
+@media (max-width:768px) and (max-height:600px){.ga-c{height:36px}.ga-n{height:44px}.btn.g-wa{height:54px}}
+@media (prefers-reduced-motion:reduce){.g-fixo,.ga-l.roda li,.ga-l.roda li.on,.ga-l.roda li.sai{transition:none;transform:none}}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18623631031"></script>
 <script>
@@ -148,46 +122,79 @@ document.addEventListener("click",conta,true);document.addEventListener("auxclic
 </head>
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
-<div class="topo"><header class="nav"><div class="w">
-<a class="marca" href="../" aria-label="Thiago Benine, início"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><path transform="translate(3.73 34.65) scale(0.03 -0.03)" d="M375 0Q289 0 248 39Q207 79 207 160V659H325V169Q325 132 343 114Q361 96 396 96H528V0ZM46 438V534H528V438Z" fill="#EDEDEF"/><path transform="translate(15.15 34.65) scale(0.03 -0.03)" d="M350 -12Q305 -12 271 4Q236 21 212 50Q189 78 177 115L192 135L186 0H74V710H192V407L181 429Q190 461 213 488Q236 514 271 530Q307 546 350 546Q417 546 466 513Q515 479 541 417Q568 354 568 267Q568 180 541 117Q515 55 466 21Q417 -12 350 -12ZM322 94Q381 94 413 140Q445 185 445 267Q445 349 413 394Q381 440 324 440Q283 440 254 419Q224 399 208 361Q192 322 192 267Q192 213 209 174Q225 136 254 115Q283 94 322 94Z" fill="#EDEDEF"/><rect class="cur" x="34.39" y="31.05" width="8.5" height="3.6" rx=".6" fill="#4ADE9A"/></svg><span><b>thiago benine</b><span>Engenheiro de Software Sênior</span></span></a>
-<div class="lado"><a class="pil num" href="https://www.99freelas.com.br/user/thiago-benine" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg> 4,97 na 99<span class="sr">Freelas: ver avaliações no perfil</span><span class="sr"> (abre em nova aba)</span></a></div></div></header>
 <main id="conteudo">
-<section class="gh" aria-labelledby="titulo-google"><div class="w">
-<div>
-<h1 id="titulo-google">Nº&nbsp;1 da <em>99Freelas</em></h1>
-<p class="g-sub"><span>Dev sênior, mais de 10 anos de experiência</span><span>Engenheiro pela USP</span></p>
-<a class="selo" href="https://www.99freelas.com.br/user/thiago-benine" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5h10v2.2h2.6v1.6c0 2.3-1.6 4.1-3.8 4.4-.8 1.6-2.1 2.6-3.6 2.9v2.2h3.3v1.7H6.5v-1.7h3.3v-2.2c-1.5-.3-2.8-1.3-3.6-2.9-2.2-.3-3.8-2.1-3.8-4.4V4.7H5zM5 6.3H4v.1c0 1.1.6 2 1.5 2.5-.3-.8-.5-1.6-.5-2.6zm10 0v0c0 1-.2 1.8-.5 2.6.9-.5 1.5-1.4 1.5-2.5v-.1z" fill="currentColor"/></svg>1º colocado no ranking da 99Freelas<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="sr"> (abre em nova aba)</span></a>
-<p class="l"><b>Criação de sites profissionais para empresas.</b> Sites institucionais, landing pages e lojas virtuais, do layout à publicação.</p>
-<div class="g-preco"><div class="g-valor"><span>A partir de</span> <b>R$&nbsp;600</b></div><div class="g-cond">Pagamento único e preço fechado antes de começar.</div></div>
-<a class="btn g-wa" href="https://wa.me/5512991581631?text=Oi%2C%20vim%20pelo%20Google%20e%20quero%20um%20site" target="_blank" rel="noopener" data-conv="wa"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41"/></svg> Chamar no WhatsApp<span class="sr"> (abre em nova aba)</span></a>
+<section class="gh" aria-labelledby="titulo-google"><div class="gw">
+<header class="g-top"><a class="marca" href="../" aria-label="Thiago Benine, início"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><path transform="translate(3.73 34.65) scale(0.03 -0.03)" d="M375 0Q289 0 248 39Q207 79 207 160V659H325V169Q325 132 343 114Q361 96 396 96H528V0ZM46 438V534H528V438Z" fill="#EDEDEF"/><path transform="translate(15.15 34.65) scale(0.03 -0.03)" d="M350 -12Q305 -12 271 4Q236 21 212 50Q189 78 177 115L192 135L186 0H74V710H192V407L181 429Q190 461 213 488Q236 514 271 530Q307 546 350 546Q417 546 466 513Q515 479 541 417Q568 354 568 267Q568 180 541 117Q515 55 466 21Q417 -12 350 -12ZM322 94Q381 94 413 140Q445 185 445 267Q445 349 413 394Q381 440 324 440Q283 440 254 419Q224 399 208 361Q192 322 192 267Q192 213 209 174Q225 136 254 115Q283 94 322 94Z" fill="#EDEDEF"/><rect class="cur" x="34.39" y="31.05" width="8.5" height="3.6" rx=".6" fill="#4ADE9A"/></svg><span><b>thiago benine</b><span>Engenheiro de Software Sênior</span></span></a></header>
+<h1 id="titulo-google">Nº&nbsp;1 na <a href="https://www.99freelas.com.br/user/thiago-benine" target="_blank" rel="noopener"><em>99Freelas</em><svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="sr"> (ver o ranking no perfil, abre em nova aba)</span></a></h1>
+<p class="g-apoio">Criação de sites profissionais para empresas</p>
+<div class="ga" role="group" aria-label="Avaliações 5 estrelas de clientes na 99Freelas">
+<div class="ga-c"><span class="st" role="img" aria-label="5 estrelas"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg></span><button type="button" class="ga-p" hidden><svg class="i i-pausa" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2.5h3.4v13H4zM10.6 2.5H14v13h-3.4z" fill="currentColor"/></svg><svg class="i i-segue" viewBox="0 0 18 18" aria-hidden="true"><path d="M4.5 2.2L15.5 9l-11 6.8z" fill="currentColor"/></svg><svg class="i i-passa" viewBox="0 0 18 18" aria-hidden="true"><path d="M6.5 3l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></div>
+<ul class="ga-l">
+<li><blockquote>“O site ficou muito acima do esperado.”</blockquote><p>Kassio L.</p></li>
+<li><blockquote>“Sem dúvidas o melhor do 99 Freelas”</blockquote><p>Marcello G.</p></li>
+<li><blockquote>“Já fiz 20 projetos com ele e foram um sucesso.”</blockquote><p>Ivan M.</p></li>
+<li><blockquote>“Meu site ficou muito além do que imaginei…”</blockquote><p>Nathália G.</p></li>
+<li><blockquote>“Ótimo trabalho. Entregue antes do prazo combinado.”</blockquote><p>Mario P.</p></li>
+<li><blockquote>“Quem está procurando alguém competente, já achou.”</blockquote><p>Douglas V.</p></li>
+<li><blockquote>“A página de vendas entregue pelo Thiago ficou excelente.”</blockquote><p>Herbert B.</p></li>
+<li><blockquote>“Thiago é extremamente rápido e profissional…”</blockquote><p>Lucas S.</p></li>
+<li><blockquote>“…entregou tudo exatamente como pedi…”</blockquote><p>Alifer R.</p></li>
+<li><blockquote>“Executou o trabalho de maneira brilhante!”</blockquote><p>Daniela B.</p></li>
+<li><blockquote>“…tira todas as dúvidas, deixa tudo muito claro…”</blockquote><p>Laura K.</p></li>
+<li><blockquote>“…conseguiu deixar até melhor do que pedi…”</blockquote><p>Carlos E.</p></li>
+<li><blockquote>“O cara é muito prestativo. Nunca vi igual.”</blockquote><p>Bruno C.</p></li>
+<li><blockquote>“…comunicação clara, entregou bem antes do prazo.”</blockquote><p>Claudione F.</p></li>
+<li><blockquote>“Conquistou minha confiança e admiração!”</blockquote><p>Lisandra N.</p></li>
+<li><blockquote>“…executou tudo com uma precisão impressionante…”</blockquote><p>Saulo M.</p></li>
+<li><blockquote>“Ficou perfeito o trabalho, podem contratar.”</blockquote><p>Marcia F.</p></li>
+<li><blockquote>“O resultado ficou realmente acima das minhas expectativas…”</blockquote><p>Cleonio X.</p></li>
+<li><blockquote>“Profissional nota 10! Missão dada é missão cumprida.”</blockquote><p>Ricardo C.</p></li>
+<li><blockquote>“…cumpriu exatamente o que me prometeu…”</blockquote><p>Cauê K.</p></li>
+<li><blockquote>“Compreende muito bem o projeto e suas lacunas.”</blockquote><p>Gean B.</p></li>
+<li><blockquote>“Mais uma vez entregou um trabalho maravilhoso…”</blockquote><p>Lucca F.</p></li>
+<li><blockquote>“…explicou todos os passos com muita clareza…”</blockquote><p>Bianca G.</p></li>
+<li><blockquote>“…entregou mais que eu esperava!”</blockquote><p>Izabelle L.</p></li>
+<li><blockquote>“Excelente profissional, criativo, pontual e ágil.”</blockquote><p>John S.</p></li>
+<li><blockquote>“…ficou tudo exatamente como eu queria”</blockquote><p>Maria S.</p></li>
+<li><blockquote>“Sua entrega vai além do combinado…”</blockquote><p>Rafael M.</p></li>
+<li><blockquote>“Thiago é rápido e eficiente. Ótimo profissional.”</blockquote><p>Eduardo M.</p></li>
+<li><blockquote>“Extremamente rápido, ótima comunicação…”</blockquote><p>Leonardo B.</p></li>
+<li><blockquote>“…Thiago superou as expectativas.”</blockquote><p>Matheus P.</p></li>
+</ul>
+<a class="ga-n num" href="https://www.99freelas.com.br/user/thiago-benine" target="_blank" rel="noopener"><span>Nota <b>4,96</b> em <b>515</b> avaliações</span><svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="sr"> (abre em nova aba)</span></a>
 </div>
-<aside class="gn" aria-labelledby="titulo-nota">
-<div class="gn-cab"><h2 id="titulo-nota">Perfil na 99Freelas</h2>
-<div class="gn-nota num"><b>4,97</b><div><span class="st" role="img" aria-label="5 estrelas"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg></span><span>450 avaliações</span></div></div></div>
-<div class="gn-num num"><div><b>468</b><span>projetos concluídos</span></div><div><b>449</b><span>recomendações</span></div></div>
-<div class="gn-pe"><a class="btn cl" href="https://www.99freelas.com.br/user/thiago-benine" target="_blank" rel="noopener">Conferir no perfil <svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="sr"> (abre em nova aba)</span></a>
-<p class="num">Dados do perfil em 11/12/2026</p></div>
-</aside>
+<div class="g-acao"><a class="btn g-wa" href="https://wa.me/5512991581631?text=Oi%2C%20vim%20pelo%20Google%20e%20quero%20um%20site" target="_blank" rel="noopener" data-conv="wa"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41"/></svg> Chamar no WhatsApp<span class="sr"> (abre em nova aba)</span></a>
+<p class="g-preco">A partir de <b>R$&nbsp;600</b>, pagamento único</p></div>
 </div></section>
-<section class="sec gv" aria-labelledby="titulo-avaliacoes"><div class="w">
-<div class="cab"><h2 id="titulo-avaliacoes">Quem já fez o site <em>comigo</em></h2>
-<p>Avaliações de sites, páginas e lojas virtuais, copiadas do meu perfil na 99Freelas.</p></div>
-<div class="gv-g"><figure class="dq"><span class="st" aria-hidden="true"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg></span><span class="sr">Nota 5 de 5. </span><blockquote><p>“Thiago é um excelente profissional! Competente, atencioso, paciente, dedicado e comprometido. Apresenta um trabalho de excelente qualidade, com organização, transparência e cuidado com cada detalhe. Além da competência técnica, é muito gentil e solícito, tornando todo o processo tranquilo e produtivo. Estou muito satisfeita com o trabalho realizado. Conquistou minha confiança e admiração! Em novos projetos, certamente voltarei a contratá-lo. Recomendo de olhos fechados!”</p></blockquote><figcaption class="qm"><b>Lisandra N.</b><span>Criação, estruturação e gestão de e-commerce e marketplaces</span></figcaption></figure><figure class="dq"><span class="st" aria-hidden="true"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg></span><span class="sr">Nota 5 de 5. </span><blockquote><p>“Thiago executou o trabalho perfeitamente, respeitando todos os detalhes solicitados e mantendo a identidade visual do meu site e portfólio. Demonstrou profissionalismo, competência e atenção aos detalhes. Fiquei muito satisfeita com o resultado e sempre trabalho com ele. Recomendo seu trabalho sem ressalvas!”</p></blockquote><figcaption class="qm"><b>Nathália G.</b><span>Atualização de site e portfólio: inclusão de novos depoimentos</span></figcaption></figure><figure class="dq"><span class="st" aria-hidden="true"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg></span><span class="sr">Nota 5 de 5. </span><blockquote><p>“Thiago é extremamente competente. Compreende muito bem o projeto e suas lacunas. Entrega um serviço excepcional. Parabéns!”</p></blockquote><figcaption class="qm"><b>Gean B.</b><span>Desenvolvimento de landing page institucional</span></figcaption></figure><figure class="dq"><span class="st" aria-hidden="true"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg></span><span class="sr">Nota 5 de 5. </span><blockquote><p>“A página de vendas entregue pelo Thiago ficou excelente. Com certeza contrataria novamente.”</p></blockquote><figcaption class="qm"><b>Herbert B.</b><span>Reprodução fiel de página de vendas no WordPress com Elementor</span></figcaption></figure></div>
-<p class="gv-mais"><a class="btn cl" href="https://www.99freelas.com.br/user/thiago-benine" target="_blank" rel="noopener">Ver as 450 avaliações <svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="sr"> (abre em nova aba)</span></a></p>
+<section class="gq" aria-labelledby="titulo-fim"><div class="gw">
+<h2 id="titulo-fim">Quem faz o <em>seu&nbsp;site</em></h2>
+<p class="gq-t"><b>Dev sênior, mais de 10 anos de experiência</b><b>Engenheiro pela USP</b>Sites institucionais, landing pages e lojas virtuais, do layout à publicação. São 539 projetos concluídos na 99Freelas.</p>
+<div class="gq-a"><a class="btn g-wa" href="https://wa.me/5512991581631?text=Oi%2C%20vim%20pelo%20Google%20e%20quero%20um%20site" target="_blank" rel="noopener" data-conv="wa"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41"/></svg> Chamar no WhatsApp<span class="sr"> (abre em nova aba)</span></a>
+<p class="g-preco">A partir de <b>R$&nbsp;600</b>, <span>preço fechado antes de começar</span></p></div>
 </div></section>
-<section class="sec gf" aria-labelledby="titulo-fim"><div class="w"><div class="cta">
-<h2 id="titulo-fim">Vamos criar o <em>seu&nbsp;site?</em></h2>
-<p>Me conte o que você precisa pelo WhatsApp.</p>
-<div class="g-preco"><div class="g-valor"><span>A partir de</span> <b>R$&nbsp;600</b></div><div class="g-cond">Pagamento único e preço fechado antes de começar.</div></div>
-<div class="bt"><a class="btn g-wa" href="https://wa.me/5512991581631?text=Oi%2C%20vim%20pelo%20Google%20e%20quero%20um%20site" target="_blank" rel="noopener" data-conv="wa"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41"/></svg> Chamar no WhatsApp<span class="sr"> (abre em nova aba)</span></a></div>
-<small class="num"><span><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.47 5.3 5.8.68-4.3 3.95 1.16 5.73L10 14.35 4.87 17.26l1.16-5.73L1.73 7.58l5.8-.68z" fill="currentColor"/></svg> 4,97 em 450 avaliações</span><span>1º colocado no ranking da 99Freelas</span></small>
-</div></div></section>
 </main>
-</div>
-<footer class="g-rod"><div class="w num"><span>© 2026 Thiago Benine</span><a href="../">Ver o portfólio completo</a></div></footer>
+<footer class="g-rod"><div class="gw num"><span>Trechos de avaliações e números do meu perfil na 99Freelas em 18/12/2026.</span><a href="../">Ver o portfólio completo</a></div></footer>
 <div class="g-fixo"><a class="btn g-wa" href="https://wa.me/5512991581631?text=Oi%2C%20vim%20pelo%20Google%20e%20quero%20um%20site" target="_blank" rel="noopener" data-conv="wa"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41"/></svg> Chamar no WhatsApp<span class="sr"> (abre em nova aba)</span></a></div>
 <script>
-(()=>{const f=document.querySelector(".g-fixo");if(!f)return;const alvos=[...document.querySelectorAll(".gh .g-wa,.cta .g-wa")];if(!("IntersectionObserver"in window)||!alvos.length){f.classList.add("on");return}const vis=new Map(alvos.map(a=>[a,false]));const io=new IntersectionObserver(es=>{es.forEach(e=>vis.set(e.target,e.intersectionRatio>=.5));f.classList.toggle("on",![...vis.values()].some(Boolean))},{threshold:[0,.5,1]});alvos.forEach(a=>io.observe(a))})();
+(()=>{const c=document.querySelector(".ga"),l=c.querySelector(".ga-l"),b=c.querySelector(".ga-p"),it=[...l.children],
+calmo=matchMedia("(prefers-reduced-motion:reduce)");let i=0,t=0,tipo="",parado=false,segura=false,mouse=false,fora=false;
+const passa=()=>{it.forEach(x=>x.classList.remove("sai"));it[i].classList.replace("on","sai");i=(i+1)%it.length;it[i].classList.add("on")};
+const liga=()=>{clearTimeout(t);const q=calmo.matches;b.dataset.i=q?"passa":parado?"segue":"pausa";
+b.setAttribute("aria-label",q?"Próxima avaliação":parado?"Continuar as avaliações":"Pausar as avaliações");
+if(!(q||parado||segura||mouse||fora||document.hidden))t=setTimeout(()=>{passa();liga()},2000)};
+const alterna=()=>{if(calmo.matches)passa();else{parado=!parado;if(!parado)mouse=false}liga()};
+b.addEventListener("click",alterna);
+c.addEventListener("click",e=>{if(tipo!=="mouse"&&tipo&&!e.target.closest("a,button"))alterna()});
+c.addEventListener("pointerdown",e=>{tipo=e.pointerType;if(tipo!=="mouse"){segura=true;liga()}});
+["pointerup","pointercancel"].forEach(n=>addEventListener(n,()=>{if(segura){segura=false;liga()}}));
+c.addEventListener("pointerenter",e=>{if(e.pointerType==="mouse"){mouse=true;liga()}});
+c.addEventListener("pointerleave",e=>{if(e.pointerType==="mouse"){mouse=false;liga()}});
+document.addEventListener("visibilitychange",liga);calmo.addEventListener("change",liga);
+if("IntersectionObserver"in window)new IntersectionObserver(es=>{fora=!es[es.length-1].isIntersecting;liga()}).observe(l);
+l.classList.add("roda");it[0].classList.add("on");b.hidden=false;liga()})();
+</script>
+<script>
+(()=>{const f=document.querySelector(".g-fixo");if(!f)return;const alvos=[...document.querySelectorAll(".gh .g-wa,.gq .g-wa")];if(!("IntersectionObserver"in window)||!alvos.length){f.classList.add("on");return}const vis=new Map(alvos.map(a=>[a,false]));const io=new IntersectionObserver(es=>{es.forEach(e=>vis.set(e.target,e.intersectionRatio>=.5));f.classList.toggle("on",![...vis.values()].some(Boolean))},{threshold:[0,.5,1]});alvos.forEach(a=>io.observe(a))})();
 </script>
 </body>
 </html>
